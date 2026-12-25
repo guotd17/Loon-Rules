@@ -7,3 +7,8 @@ DOMAIN,ntp.nasa.gov,DIRECT
 DEST-PORT,123,DIRECT
 DOMAIN,gdmf.apple.com,DIRECT
 DOMAIN,static01.flowaccess.org,DIRECT
+DOMAIN-SUFFIX,caiyunapp.com,DIRECT
+DOMAIN-SUFFIX,xiaohongshu.com,DIRECT
+DOMAIN-SUFFIX,weixin.qq.com,DIRECT
+DOMAIN-SUFFIX,qweather.com,DIRECT
+DOMAIN-SUFFIX,163.com,DIRECT
