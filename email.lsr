@@ -1,0 +1,7 @@
+# ===== Loon 远程规则：邮件 / Outlook =====
+# 添加为远程规则时，Policy 选「香港时延优选」（与每行保持一致，双保险）
+DOMAIN-SUFFIX,office365.com,香港时延优选
+DOMAIN,outlook.office.com,香港时延优选
+DOMAIN-SUFFIX,live.com,香港时延优选
+DOMAIN-SUFFIX,hotmail.com,香港时延优选
+DOMAIN-SUFFIX,outlook.com,香港时延优选

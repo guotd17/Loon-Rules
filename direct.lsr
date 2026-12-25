@@ -1,0 +1,9 @@
+# ===== Loon 远程规则：直连补丁 =====
+# 添加为远程规则时，Policy 选「DIRECT」
+DOMAIN-SUFFIX,bilibili.com,DIRECT
+DOMAIN-SUFFIX,tencent-cloud.net,DIRECT
+DOMAIN-SUFFIX,ntp.org,DIRECT
+DOMAIN,ntp.nasa.gov,DIRECT
+DEST-PORT,123,DIRECT
+DOMAIN,gdmf.apple.com,DIRECT
+DOMAIN,static01.flowaccess.org,DIRECT
